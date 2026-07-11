@@ -15,7 +15,8 @@ struct ContentView: View {
                 Image(systemName: "book")
                     .imageScale(.large)
                     .foregroundStyle(.tint)
-                Text("wei xin")
+                Text("wei xin and nila 9am")
+                
                     .foregroundColor(.white)
             }
         }
